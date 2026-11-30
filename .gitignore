@@ -1,4 +1,14 @@
 node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/staticfiles/
+backend/db.sqlite3
 .env
 .env.*
+!.env.example
 .DS_Store
